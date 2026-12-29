@@ -110,6 +110,7 @@ Genkit is a framework designed to help you build AI-powered applications and fea
    - [`genkitx-posthog`](https://github.com/orchlab/genkitx-posthog) - Plugin to integrate with PostHog for telemetry and analytics.
    - [`ejentum-genkit`](https://github.com/ejentum/ejentum-genkit) - Plugin that registers four agent-callable tools (reasoning, code, anti-deception, memory) the model calls before generating. Each call returns a structured cognitive scaffold from the Ejentum Reasoning Harness.
    - [`@traceai/genkit`](https://docs.futureagi.com/docs/integrations/traceai/genkit) - Span processor that sends Genkit's OpenTelemetry spans for flows, models and tools to Future AGI for tracing.
+   - [`taintwall`](https://github.com/avinashgaurav/taintwall/blob/main/docs/adapters.md) - Guard for Genkit tool calls (`genkitGuard`, `guardGenkitTools` from `taintwall/adapters/genkit`): once a tool result carries outside text, calls that write or send data wait for a person's approval of that exact call, and tool results are redacted.
 
 ### Python - Official
 1. Model / Embedding Plugins
