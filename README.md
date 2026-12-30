@@ -148,6 +148,7 @@ Genkit is a framework designed to help you build AI-powered applications and fea
    - [`qdrant`](https://github.com/qdrant/qdrant-genkit/tree/main/go) - Plugin for Qdrant Vector Stores.
 3. Monitoring Plugin:
    - [`opentelemetry`](https://github.com/xavidop/genkit-opentelemetry-go) - Plugin for OpenTelemetry to monitor Genkit applications.
+   - [`langwatch`](https://langwatch.ai/docs/integration/go/integrations/genkit) - Go package that sends Genkit's OpenTelemetry spans for flows, models and tools to LangWatch for tracing.
 
 ### Dart - Official
 
